@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Ask other players
+    url: https://forum.acgao.com/forums/tanks-a-lot
+    about: Ask about multiplayer setup, controls, or gameplay in the Tanks-a-Lot forum.
+  - name: Get private support
+    url: https://support.acgao.com/
+    about: Contact ACGAO about your account or share diagnostic logs privately.

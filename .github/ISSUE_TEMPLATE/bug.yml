@@ -1,0 +1,35 @@
+name: Report a bug
+description: Tell us what went wrong in Tanks-a-Lot.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report is public.** Remove personal details from screenshots.
+        Use [ACGAO Support](https://support.acgao.com/) for account questions and diagnostic logs.
+  - type: input
+    id: device
+    attributes:
+      label: Device and software
+      description: Include your device model, operating system version, and Tanks-a-Lot version.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do?
+      description: List the steps that led to the problem. If it involves the controls, tell us which controls you used.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened?
+      description: Describe what you expected and what happened instead. Include any error message.
+    validations:
+      required: true
+  - type: textarea
+    id: multiplayer
+    attributes:
+      label: Which devices took part in the match?
+      description: For multiplayer problems, tell us which device hosted, which devices joined, and what each player saw.

@@ -1,0 +1,20 @@
+name: Request a feature
+description: Suggest a change to Tanks-a-Lot.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This request is public.** Keep personal details out of your description and screenshots.
+  - type: textarea
+    id: goal
+    attributes:
+      label: What would you like to do?
+      description: Give an example from the game and explain what gets in the way.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: How would the feature work?
+      description: Describe how you would use it. Mention any devices or controls it would need.
