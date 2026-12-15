@@ -1,4 +1,4 @@
-# Context
+# Tanks-a-Lot is a multi-player LAN-based tank battle game for iPhone, iPad, Apple TV and Mac.
 
 <img src="assets/app-icon.webp" alt="Tanks-a-Lot app icon" width="96" align="right">
 
